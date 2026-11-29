@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T02:25:52.661Z",
+ "updatedAt": "2026-11-29T09:51:01.288Z",
  "provider": "Gemini (Google)",
  "sources": [
   {
@@ -11,14 +11,12 @@
    ],
    "marketId": "aldi-sued",
    "ok": true,
-   "count": 77,
+   "count": 78,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
    "editions": [
     "2026-11-30"
-   ],
-   "partial": true,
-   "note": "Teil 5 von 8 nicht gelesen – wird beim nächsten Lauf erneut versucht."
+   ]
   },
   {
    "id": "discounto-rewe",
@@ -34,7 +32,8 @@
    "validTo": "2026-12-05",
    "editions": [
     "2026-11-30"
-   ]
+   ],
+   "note": "bereits ausgelesen"
   },
   {
    "id": "discounto-lidl",
@@ -50,7 +49,8 @@
    "validTo": "2026-12-05",
    "editions": [
     "2026-11-30"
-   ]
+   ],
+   "note": "bereits ausgelesen"
   },
   {
    "id": "discounto-netto",
@@ -66,7 +66,8 @@
    "validTo": "2026-12-05",
    "editions": [
     "2026-11-30"
-   ]
+   ],
+   "note": "bereits ausgelesen"
   },
   {
    "id": "discounto-penny",
@@ -77,14 +78,12 @@
    ],
    "marketId": "penny",
    "ok": true,
-   "count": 111,
+   "count": 115,
    "validFrom": "2026-11-30",
    "validTo": "2026-12-05",
    "editions": [
     "2026-11-30"
-   ],
-   "partial": true,
-   "note": "Teil 2 von 12 nicht gelesen – wird beim nächsten Lauf erneut versucht."
+   ]
   },
   {
    "id": "discounto-kaufland",
@@ -97,7 +96,8 @@
    "validTo": "2026-12-05",
    "editions": [
     "2026-11-30"
-   ]
+   ],
+   "note": "bereits ausgelesen"
   },
   {
    "id": "discounto-norma",
@@ -110,7 +110,8 @@
    "validTo": "2026-12-05",
    "editions": [
     "2026-11-30"
-   ]
+   ],
+   "note": "bereits ausgelesen"
   },
   {
    "id": "fol-no-frills",
@@ -124,7 +125,7 @@
    "editions": [
     "2026-11-26"
    ],
-   "note": "Die KI-Antwort enthielt keine lesbaren Daten."
+   "note": "Die KI hat im Prospekt keine Angebote gefunden."
   },
   {
    "id": "fol-tnt",
