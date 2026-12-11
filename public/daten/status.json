@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T10:00:09.094Z",
+ "updatedAt": "2026-12-11T05:58:46.723Z",
  "provider": "Gemini (Google)",
  "sources": [
   {
@@ -67,7 +67,8 @@
    "validTo": "2026-12-12",
    "editions": [
     "2026-12-07"
-   ]
+   ],
+   "note": "bereits ausgelesen"
   },
   {
    "id": "discounto-penny",
@@ -83,16 +84,23 @@
    "validTo": "2026-12-12",
    "editions": [
     "2026-12-07"
-   ]
+   ],
+   "note": "bereits ausgelesen"
   },
   {
    "id": "discounto-kaufland",
    "label": "Kaufland",
    "cityId": "muenchen",
    "marketId": "kaufland",
-   "ok": false,
-   "count": 0,
-   "note": "Keine aktuelle Ausgabe gefunden."
+   "ok": true,
+   "count": 200,
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "editions": [
+    "2026-12-07"
+   ],
+   "partial": true,
+   "note": "Teil 6 von 20 nicht gelesen – wird beim nächsten Lauf erneut versucht."
   },
   {
    "id": "discounto-norma",
@@ -100,14 +108,12 @@
    "cityId": "muenchen",
    "marketId": "norma",
    "ok": true,
-   "count": 74,
+   "count": 79,
    "validFrom": "2026-12-07",
    "validTo": "2026-12-12",
    "editions": [
     "2026-12-07"
-   ],
-   "partial": true,
-   "note": "Teil 1, 9 von 12 nicht gelesen – wird beim nächsten Lauf erneut versucht."
+   ]
   },
   {
    "id": "fol-no-frills",
@@ -115,27 +121,21 @@
    "cityId": "toronto",
    "marketId": "no-frills",
    "ok": true,
-   "count": 114,
-   "validFrom": "2026-12-03",
-   "validTo": "2026-12-09",
+   "count": 96,
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-16",
    "editions": [
-    "2026-12-03"
-   ],
-   "note": "bereits ausgelesen"
+    "2026-12-10"
+   ]
   },
   {
    "id": "fol-tnt",
    "label": "T&T",
    "cityId": "toronto",
    "marketId": "tnt",
-   "ok": true,
-   "count": 14,
-   "validFrom": "2026-12-04",
-   "validTo": "2026-12-10",
-   "editions": [
-    "2026-12-04"
-   ],
-   "note": "bereits ausgelesen"
+   "ok": false,
+   "count": 0,
+   "note": "Keine aktuelle Ausgabe gefunden."
   },
   {
    "id": "alnatura-wochenangebote",
@@ -147,7 +147,7 @@
    "marketId": "alnatura",
    "ok": false,
    "count": 0,
-   "note": "Keine Angebote auf der Seite gefunden."
+   "note": "fetch failed"
   }
  ]
 }
