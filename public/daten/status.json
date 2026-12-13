@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T05:58:46.723Z",
+ "updatedAt": "2026-12-13T10:35:29.968Z",
  "provider": "Gemini (Google)",
  "sources": [
   {
@@ -11,13 +11,12 @@
    ],
    "marketId": "aldi-sued",
    "ok": true,
-   "count": 66,
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-12",
+   "count": 95,
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
    "editions": [
-    "2026-12-07"
-   ],
-   "note": "bereits ausgelesen"
+    "2026-12-14"
+   ]
   },
   {
    "id": "discounto-rewe",
@@ -27,14 +26,9 @@
     "muenchen"
    ],
    "marketId": "rewe",
-   "ok": true,
-   "count": 172,
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-12",
-   "editions": [
-    "2026-12-07"
-   ],
-   "note": "bereits ausgelesen"
+   "ok": false,
+   "count": 0,
+   "note": "Keine aktuelle Ausgabe gefunden."
   },
   {
    "id": "discounto-lidl",
@@ -45,13 +39,14 @@
    ],
    "marketId": "lidl",
    "ok": true,
-   "count": 129,
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-12",
+   "count": 101,
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
    "editions": [
-    "2026-12-07"
+    "2026-12-14"
    ],
-   "note": "bereits ausgelesen"
+   "partial": true,
+   "note": "Teil 4, 5, 8 von 11 nicht gelesen – wird beim nächsten Lauf erneut versucht."
   },
   {
    "id": "discounto-netto",
@@ -62,13 +57,15 @@
    ],
    "marketId": "netto",
    "ok": true,
-   "count": 136,
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-12",
+   "count": 150,
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
    "editions": [
-    "2026-12-07"
+    "2026-12-14",
+    "2026-12-14"
    ],
-   "note": "bereits ausgelesen"
+   "partial": true,
+   "note": "Teil 3 von 3 nicht gelesen – wird beim nächsten Lauf erneut versucht."
   },
   {
    "id": "discounto-penny",
@@ -79,13 +76,14 @@
    ],
    "marketId": "penny",
    "ok": true,
-   "count": 131,
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-12",
+   "count": 67,
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
    "editions": [
-    "2026-12-07"
+    "2026-12-14"
    ],
-   "note": "bereits ausgelesen"
+   "partial": true,
+   "note": "Teil 2, 3 von 10 nicht gelesen – wird beim nächsten Lauf erneut versucht."
   },
   {
    "id": "discounto-kaufland",
@@ -93,14 +91,14 @@
    "cityId": "muenchen",
    "marketId": "kaufland",
    "ok": true,
-   "count": 200,
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-12",
+   "count": 98,
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
    "editions": [
-    "2026-12-07"
+    "2026-12-14"
    ],
    "partial": true,
-   "note": "Teil 6 von 20 nicht gelesen – wird beim nächsten Lauf erneut versucht."
+   "note": "Teil 1, 2 von 9 nicht gelesen – wird beim nächsten Lauf erneut versucht."
   },
   {
    "id": "discounto-norma",
@@ -108,12 +106,14 @@
    "cityId": "muenchen",
    "marketId": "norma",
    "ok": true,
-   "count": 79,
-   "validFrom": "2026-12-07",
-   "validTo": "2026-12-12",
+   "count": 56,
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
    "editions": [
-    "2026-12-07"
-   ]
+    "2026-12-14"
+   ],
+   "partial": true,
+   "note": "Teil 1, 4, 6 von 8 nicht gelesen – wird beim nächsten Lauf erneut versucht."
   },
   {
    "id": "fol-no-frills",
@@ -126,16 +126,21 @@
    "validTo": "2026-12-16",
    "editions": [
     "2026-12-10"
-   ]
+   ],
+   "note": "bereits ausgelesen"
   },
   {
    "id": "fol-tnt",
    "label": "T&T",
    "cityId": "toronto",
    "marketId": "tnt",
-   "ok": false,
-   "count": 0,
-   "note": "Keine aktuelle Ausgabe gefunden."
+   "ok": true,
+   "count": 80,
+   "validFrom": "2026-12-11",
+   "validTo": "2026-12-17",
+   "editions": [
+    "2026-12-11"
+   ]
   },
   {
    "id": "alnatura-wochenangebote",
@@ -145,9 +150,10 @@
     "muenchen"
    ],
    "marketId": "alnatura",
-   "ok": false,
-   "count": 0,
-   "note": "fetch failed"
+   "ok": true,
+   "count": 6,
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19"
   }
  ]
 }
