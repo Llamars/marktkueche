@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T07:23:18.763Z",
+ "updatedAt": "2026-12-24T18:31:16.223Z",
  "provider": "Gemini (Google)",
  "sources": [
   {
@@ -16,7 +16,8 @@
    "validTo": "2026-12-26",
    "editions": [
     "2026-12-21"
-   ]
+   ],
+   "note": "bereits ausgelesen"
   },
   {
    "id": "discounto-rewe",
@@ -26,13 +27,9 @@
     "muenchen"
    ],
    "marketId": "rewe",
-   "ok": true,
-   "count": 142,
-   "validFrom": "2026-12-21",
-   "validTo": "2026-12-24",
-   "editions": [
-    "2026-12-21"
-   ]
+   "ok": false,
+   "count": 0,
+   "note": "Keine aktuelle Ausgabe gefunden."
   },
   {
    "id": "discounto-lidl",
@@ -42,14 +39,9 @@
     "muenchen"
    ],
    "marketId": "lidl",
-   "ok": true,
-   "count": 93,
-   "validFrom": "2026-12-21",
-   "validTo": "2026-12-24",
-   "editions": [
-    "2026-12-21"
-   ],
-   "note": "bereits ausgelesen"
+   "ok": false,
+   "count": 0,
+   "note": "Keine aktuelle Ausgabe gefunden."
   },
   {
    "id": "discounto-netto",
@@ -59,14 +51,9 @@
     "muenchen"
    ],
    "marketId": "netto",
-   "ok": true,
-   "count": 122,
-   "validFrom": "2026-12-21",
-   "validTo": "2026-12-24",
-   "editions": [
-    "2026-12-21"
-   ],
-   "note": "bereits ausgelesen"
+   "ok": false,
+   "count": 0,
+   "note": "Keine aktuelle Ausgabe gefunden."
   },
   {
    "id": "discounto-penny",
@@ -76,56 +63,36 @@
     "muenchen"
    ],
    "marketId": "penny",
-   "ok": true,
-   "count": 118,
-   "validFrom": "2026-12-21",
-   "validTo": "2026-12-24",
-   "editions": [
-    "2026-12-21"
-   ],
-   "note": "bereits ausgelesen"
+   "ok": false,
+   "count": 0,
+   "note": "Keine aktuelle Ausgabe gefunden."
   },
   {
    "id": "discounto-kaufland",
    "label": "Kaufland",
    "cityId": "muenchen",
    "marketId": "kaufland",
-   "ok": true,
-   "count": 166,
-   "validFrom": "2026-12-21",
-   "validTo": "2026-12-24",
-   "editions": [
-    "2026-12-21"
-   ],
-   "note": "bereits ausgelesen"
+   "ok": false,
+   "count": 0,
+   "note": "Keine aktuelle Ausgabe gefunden."
   },
   {
    "id": "discounto-norma",
    "label": "Norma",
    "cityId": "muenchen",
    "marketId": "norma",
-   "ok": true,
-   "count": 58,
-   "validFrom": "2026-12-21",
-   "validTo": "2026-12-24",
-   "editions": [
-    "2026-12-21"
-   ],
-   "note": "bereits ausgelesen"
+   "ok": false,
+   "count": 0,
+   "note": "Keine aktuelle Ausgabe gefunden."
   },
   {
    "id": "fol-no-frills",
    "label": "No Frills",
    "cityId": "toronto",
    "marketId": "no-frills",
-   "ok": true,
-   "count": 171,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
-   "editions": [
-    "2026-12-17"
-   ],
-   "note": "bereits ausgelesen"
+   "ok": false,
+   "count": 0,
+   "note": "Keine aktuelle Ausgabe gefunden."
   },
   {
    "id": "fol-tnt",
@@ -145,7 +112,7 @@
    ],
    "marketId": "alnatura",
    "ok": true,
-   "count": 9,
+   "count": 12,
    "validFrom": "2026-12-21",
    "validTo": "2026-12-24"
   }
